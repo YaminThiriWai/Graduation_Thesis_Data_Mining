@@ -1,0 +1,7 @@
+dataset,alpha,beta,runtime_sec,peak_memory_mb,patterns_found,pattern_file_path
+Retail,0.002,0.2,16.824785947799683,145.04512310028076,511,huopm_results/Retail/Retail_a0.002_b0.2.txt
+Retail,0.002,0.3,15.954871892929077,144.90587043762207,33,huopm_results/Retail/Retail_a0.002_b0.3.txt
+Retail,0.001,0.2,37.14049005508423,181.00321197509766,1372,huopm_results/Retail/Retail_a0.001_b0.2.txt
+Retail,0.001,0.3,34.5990571975708,180.74232578277588,91,huopm_results/Retail/Retail_a0.001_b0.3.txt
+Retail,0.0008,0.2,45.05745506286621,191.45959568023682,1916,huopm_results/Retail/Retail_a0.0008_b0.2.txt
+Retail,0.0008,0.3,44.965044021606445,191.33474731445312,135,huopm_results/Retail/Retail_a0.0008_b0.3.txt

@@ -1,0 +1,7 @@
+dataset,alpha,beta,runtime_sec,peak_memory_mb,patterns_found,pattern_file_path
+Foodmart,0.005,0.2,0.04705619812011719,0.2879152297973633,11,huopm_results/Foodmart/Foodmart_a0.005_b0.2.txt
+Foodmart,0.005,0.3,0.03759407997131348,0.28346729278564453,6,huopm_results/Foodmart/Foodmart_a0.005_b0.3.txt
+Foodmart,0.001,0.2,4.7107508182525635,5.343857765197754,940,huopm_results/Foodmart/Foodmart_a0.001_b0.2.txt
+Foodmart,0.001,0.3,4.584099292755127,5.36849308013916,406,huopm_results/Foodmart/Foodmart_a0.001_b0.3.txt
+Foodmart,0.0005,0.2,5.020701885223389,5.609886169433594,3271,huopm_results/Foodmart/Foodmart_a0.0005_b0.2.txt
+Foodmart,0.0005,0.3,5.001537084579468,5.576118469238281,2215,huopm_results/Foodmart/Foodmart_a0.0005_b0.3.txt

@@ -1,0 +1,5 @@
+dataset,alpha,beta,runtime_sec,peak_memory_mb,patterns_found,pattern_file_path
+Chainstore,0.001,0.2,0.0003361701965332031,0.0008268356323242188,0,huomil_results/Chainstore/Chainstore_a0.001_b0.2.txt
+Chainstore,0.001,0.3,0.00030994415283203125,0.0010099411010742188,0,huomil_results/Chainstore/Chainstore_a0.001_b0.3.txt
+Chainstore,0.0005,0.2,0.00024700164794921875,0.001102447509765625,0,huomil_results/Chainstore/Chainstore_a0.0005_b0.2.txt
+Chainstore,0.0005,0.3,0.00047397613525390625,0.000522613525390625,0,huomil_results/Chainstore/Chainstore_a0.0005_b0.3.txt

@@ -1,0 +1,7 @@
+dataset,alpha,beta,runtime_sec,peak_memory_mb,patterns_found,pattern_file_path
+Retail,0.002,0.2,19.208474159240723,73.18030548095703,357,huomil_results/Retail/Retail_a0.002_b0.2.txt
+Retail,0.002,0.3,17.565473079681396,73.12651920318604,7,huomil_results/Retail/Retail_a0.002_b0.3.txt
+Retail,0.001,0.2,29.317818880081177,89.9300308227539,756,huomil_results/Retail/Retail_a0.001_b0.2.txt
+Retail,0.001,0.3,30.11203908920288,89.92167949676514,11,huomil_results/Retail/Retail_a0.001_b0.3.txt
+Retail,0.0008,0.2,34.96951341629028,95.17477989196777,949,huomil_results/Retail/Retail_a0.0008_b0.2.txt
+Retail,0.0008,0.3,34.00816512107849,95.1516809463501,14,huomil_results/Retail/Retail_a0.0008_b0.3.txt

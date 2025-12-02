@@ -1,0 +1,7 @@
+dataset,alpha,beta,runtime_sec,peak_memory_mb,patterns_found,pattern_file_path
+Mushroom,0.1,0.2,0.000286102294921875,0.0008249282836914062,0,huomil_results/Mushroom/Mushroom_a0.1_b0.2.txt
+Mushroom,0.1,0.3,0.0002620220184326172,0.0010080337524414062,0,huomil_results/Mushroom/Mushroom_a0.1_b0.3.txt
+Mushroom,0.05,0.2,0.00021076202392578125,0.0011005401611328125,0,huomil_results/Mushroom/Mushroom_a0.05_b0.2.txt
+Mushroom,0.05,0.3,0.00020003318786621094,0.0005207061767578125,0,huomil_results/Mushroom/Mushroom_a0.05_b0.3.txt
+Mushroom,0.02,0.2,0.0002009868621826172,0.0014972686767578125,0,huomil_results/Mushroom/Mushroom_a0.02_b0.2.txt
+Mushroom,0.02,0.3,0.00019884109497070312,0.0005207061767578125,0,huomil_results/Mushroom/Mushroom_a0.02_b0.3.txt

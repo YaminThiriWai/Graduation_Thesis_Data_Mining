@@ -1,0 +1,2 @@
+dataset,alpha,beta,runtime_sec,peak_memory_mb,patterns_found,pattern_file_path
+Chainstore,0.01,0.2,680.7017889022827,1397.8801679611206,0,huopm_results/Chainstore/Chainstore_a0.01_b0.2.txt

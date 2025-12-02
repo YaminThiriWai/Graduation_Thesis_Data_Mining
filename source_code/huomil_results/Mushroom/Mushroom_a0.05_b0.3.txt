@@ -1,0 +1,6 @@
+# Dataset: Mushroom
+# Params: Alpha=0.05, Beta=0.3
+# Runtime: 0.000200s
+# Peak Memory: 0.000521 MB
+# Count: 0
+------------------------------
